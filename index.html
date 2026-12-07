@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="C.SPARK CHECK LINK — افحص بنية الروابط واكتشف مؤشرات التتبع والتصيد قبل فتحها. التحليل محلي داخل متصفحك.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="C.SPARK CHECK LINK">
+  <meta property="og:title" content="C.SPARK | CHECK LINK">
+  <meta property="og:description" content="افحص الرابط قبل أن تفتحه — تحليل محلي لمؤشرات التتبع والتصيد والخداع.">
+  <meta property="og:image" content="https://moodx5040.github.io/C.SPARK-CHECK-LINK/og-cover.png">
+  <meta property="og:image:width" content="1711">
+  <meta property="og:image:height" content="960">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="C.SPARK | CHECK LINK">
+  <meta name="twitter:description" content="افحص الرابط قبل أن تفتحه.">
+  <meta name="twitter:image" content="https://moodx5040.github.io/C.SPARK-CHECK-LINK/og-cover.png">
+  <title>C.SPARK | CHECK LINK</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="C.SPARK"><span class="brand-mark">C<span>.</span></span><span><b>SPARK</b><small>SECURITY LAB / 001</small></span></a>
+    <div class="top-status"><i></i> LOCAL ENGINE <span>•</span> v2.0</div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> LINK INTELLIGENCE / 001</div>
+      <h1>لا تضغط قبل<br><em>أن تتحقق.</em></h1>
+      <p>حلّل الرابط واكتشف مؤشرات التتبع والتصيّد والخداع قبل فتحه.<br>الفحص يتم محلياً داخل متصفحك — دون إرسال الرابط إلى أي جهة.</p>
+      <div class="hero-chips"><span>⌁ تحليل محلي</span><span>◈ بلا حساب</span><span>↗ بلا رفع للروابط</span></div>
+    </section>
+
+    <section class="scanner panel" aria-labelledby="scan-title">
+      <div class="panel-head">
+        <div><div class="section-kicker">01 / INPUT</div><h2 id="scan-title">فحص رابط جديد</h2></div>
+        <div class="privacy-pill"><i></i> لا يتم إرسال الرابط</div>
+      </div>
+      <form id="scan-form" novalidate>
+        <label class="input-wrap" for="url-input">
+          <span class="input-icon">↗</span>
+          <input id="url-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://example.com/path" aria-label="أدخل الرابط المراد فحصه">
+          <button class="clear-btn" id="clear-btn" type="button" aria-label="مسح الرابط">×</button>
+        </label>
+        <div class="form-bottom">
+          <button class="scan-btn" id="scan-btn" type="submit"><span>افحص الرابط</span><b>←</b></button>
+          <span class="form-note">ⓘ لا تفتح الرابط أثناء الفحص</span>
+        </div>
+        <div class="safe-note"><span>◇</span> فحص ساكن — لا يزور الموقع ولا ينفّذ الرابط أو يحمّل محتواه.</div>
+      </form>
+      <div class="engine-footer"><span>NO API KEYS</span><b>·</b><span>NO DATABASE</span><b>·</b><span>NO URL UPLOAD</span></div>
+    </section>
+
+    <section class="results" id="results" hidden aria-live="polite">
+      <div class="results-heading">
+        <div><div class="section-kicker">02 / ANALYSIS REPORT</div><h2>نتيجة الفحص</h2></div>
+        <button class="reset-btn" id="reset-btn" type="button">فحص رابط آخر <span>↻</span></button>
+      </div>
+      <div class="score-panel panel">
+        <div class="score-top"><span>مؤشر المخاطر</span><strong id="risk-label">بانتظار الفحص</strong></div>
+        <div class="score-content">
+          <div class="gauge" id="gauge"><div class="gauge-inner"><strong id="score">—</strong><small>/ 100</small></div></div>
+          <div class="score-copy"><h3 id="verdict">نتيجة التحليل</h3><p id="summary">سيظهر ملخص الفحص هنا.</p><span class="confidence" id="confidence">تحليل محلي إرشادي</span></div>
+        </div>
+        <div class="scale"><span>مخاطر أقل</span><span>مخاطر أعلى</span></div>
+      </div>
+
+      <div class="details-grid">
+        <article class="panel detail-card">
+          <div class="section-kicker">03 / URL PROFILE</div><h3>ملخص الرابط</h3>
+          <dl id="url-details"></dl>
+        </article>
+        <article class="panel detail-card">
+          <div class="section-kicker">04 / DETECTION</div><h3>تفاصيل المؤشرات</h3>
+          <div id="findings" class="findings"></div>
+        </article>
+      </div>
+      <div class="panel recommendation" id="recommendation">
+        <span class="recommend-icon">!</span><div><h3>التوصية الأمنية</h3><p id="advice"></p></div>
+      </div>
+      <div class="result-actions"><button id="copy-report" class="ghost-btn" type="button">نسخ التقرير <span>▣</span></button><span>لم يتم فتح الرابط أو الاتصال بنطاقه.</span></div>
+    </section>
+
+    <section class="how-section">
+      <div class="section-kicker">WHAT WE CHECK</div><h2>ما الذي يفحصه <em>C.SPARK؟</em></h2>
+      <div class="feature-grid">
+        <article class="feature panel"><span class="feature-no">01</span><div class="feature-icon">⌘</div><h3>بنية النطاق</h3><p>العناوين الرقمية، النطاقات الفرعية المفرطة، المنافذ غير المعتادة وطول الرابط.</p></article>
+        <article class="feature panel"><span class="feature-no">02</span><div class="feature-icon">◎</div><h3>التتبع والخداع</h3><p>نطاقات تتبّع معروفة، خدمات اختصار الروابط، وأسماء النطاقات المموّهة.</p></article>
+        <article class="feature panel"><span class="feature-no">03</span><div class="feature-icon">⌁</div><h3>إشارات التصيّد</h3><p>كلمات تسجيل الدخول والتحقق العاجل، ومعاملات إعادة التوجيه والملفات الخطرة.</p></article>
+      </div>
+    </section>
+
+    <section class="limits panel">
+      <div class="limits-icon">i</div><div><h3>اعرف حدود الفحص</h3><p>هذه الأداة تحلل نص الرابط وقواعد الكشف المدمجة فقط. لا تفحص سمعة الإنترنت لحظياً، ولا تتبع التحويلات، ولا تقرأ محتوى الصفحة. عدم اكتشاف مؤشرات لا يعني أن الرابط آمن.</p></div>
+    </section>
+  </main>
+  <footer><div class="footer-brand">C<span>.</span>SPARK <small>CHECK LINK</small></div><span>PRIVACY FIRST · LOCAL ANALYSIS</span><span>© 2026 C.SPARK LAB</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "C.SPARK CHECK LINK",
+  "short_name": "C.SPARK",
+  "description": "Local URL structure and tracking indicator checker",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
